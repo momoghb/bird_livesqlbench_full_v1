@@ -142,3 +142,7 @@ Want new dialects? Vote for new SQL dialects [🗳️ here](https://docs.google.
 ## 📄 License:
 
 cc-by-sa-4.0
+=======
+---
+license: cc-by-sa-4.0
+---
